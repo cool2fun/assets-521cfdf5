@@ -1,0 +1,210 @@
+{
+  "name": "Level Devil",
+  "slug": "level-devil",
+  "entryUrl": "https://leveldevilfull.com/play/level-devil/",
+  "capturedAt": "2026-07-22T10:10:12.821Z",
+  "navigationError": null,
+  "assets": [
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/",
+      "file": "index.html",
+      "bytes": 1952,
+      "status": 200,
+      "type": "document",
+      "contentType": "text/html"
+    },
+    {
+      "url": "https://leveldevilfull.com/cdn-cgi/speculation",
+      "file": "cdn-cgi/speculation",
+      "bytes": 151,
+      "status": 200,
+      "type": "other",
+      "contentType": "application/speculationrules+json"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/patch/poki-sdk.js",
+      "file": "patch/poki-sdk.js",
+      "bytes": 3218,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/patch/poki-sdk-core-v2.263.0.js",
+      "file": "patch/poki-sdk-core-v2.263.0.js",
+      "bytes": 173433,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/Level%20Devil.js",
+      "file": "Level%20Devil.js",
+      "bytes": 2846900,
+      "status": 200,
+      "type": "script",
+      "contentType": "application/javascript"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/patch/json/null.json?https://devs-api.poki.com/gameinfo/@sdk?href=https%3A%2F%2Fleveldevilfull.com%2Fplay%2Flevel-devil%2F&referrer=",
+      "file": "patch/json/null.json",
+      "bytes": 2,
+      "status": 200,
+      "type": "fetch",
+      "contentType": "application/json"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/assets/sfx/sound-741.mp3",
+      "file": "assets/sfx/sound-741.mp3",
+      "bytes": 2507,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/assets/sfx/sound-568.mp3",
+      "file": "assets/sfx/sound-568.mp3",
+      "bytes": 16300,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/assets/sfx/sound-734.mp3",
+      "file": "assets/sfx/sound-734.mp3",
+      "bytes": 9717,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/assets/sfx/sound-736.mp3",
+      "file": "assets/sfx/sound-736.mp3",
+      "bytes": 10971,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/assets/sfx/sound-720.mp3",
+      "file": "assets/sfx/sound-720.mp3",
+      "bytes": 1567,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/assets/sfx/sound-730.mp3",
+      "file": "assets/sfx/sound-730.mp3",
+      "bytes": 9090,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/assets/sfx/sound-742.mp3",
+      "file": "assets/sfx/sound-742.mp3",
+      "bytes": 11284,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/assets/sfx/sound-721.mp3",
+      "file": "assets/sfx/sound-721.mp3",
+      "bytes": 1880,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/assets/sfx/sound-735.mp3",
+      "file": "assets/sfx/sound-735.mp3",
+      "bytes": 4075,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/assets/sfx/sound-731.mp3",
+      "file": "assets/sfx/sound-731.mp3",
+      "bytes": 3134,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/assets/sfx/sound-727.mp3",
+      "file": "assets/sfx/sound-727.mp3",
+      "bytes": 2821,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/assets/sfx/sound-732.mp3",
+      "file": "assets/sfx/sound-732.mp3",
+      "bytes": 2507,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/assets/sfx/sound-733.mp3",
+      "file": "assets/sfx/sound-733.mp3",
+      "bytes": 5015,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/assets/sfx/sound-566.mp3",
+      "file": "assets/sfx/sound-566.mp3",
+      "bytes": 8150,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/favicon.png",
+      "file": "favicon.png",
+      "bytes": 1468,
+      "status": 200,
+      "type": "other",
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/assets/sfx/sound-726.mp3",
+      "file": "assets/sfx/sound-726.mp3",
+      "bytes": 5955,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/assets/sfx/sound-565.mp3",
+      "file": "assets/sfx/sound-565.mp3",
+      "bytes": 3134,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "audio/mpeg"
+    },
+    {
+      "url": "https://leveldevilfull.com/play/level-devil/lib/default.pak",
+      "file": "lib/default.pak",
+      "bytes": 797123,
+      "status": 200,
+      "type": "xhr",
+      "contentType": "application/octet-stream"
+    }
+  ],
+  "verification": {
+    "checkedAt": "2026-07-22T10:19:47.752Z",
+    "navigationError": null,
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedAssets": [],
+    "remoteRequests": [],
+    "status": "done"
+  }
+}
